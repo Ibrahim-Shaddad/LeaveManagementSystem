@@ -1,0 +1,13 @@
+﻿
+@{
+	ViewData["title"] = "Test View";
+}
+
+@model TestViewModel
+
+<h1>Hello @Model.Name</h1>
+
+@if (Model.DateOfBirth.HasValue)
+{
+	<h2>Your date of birth is @Model.DateOfBirth</h2>
+}
